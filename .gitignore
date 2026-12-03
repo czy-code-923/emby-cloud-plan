@@ -16,3 +16,7 @@ __pycache__/
 .validation/
 .DS_Store
 Thumbs.db
+.deployment-private/
+.worktrees/
+emby-cloud-runtime/
+jianwei-media-orchestrator/
